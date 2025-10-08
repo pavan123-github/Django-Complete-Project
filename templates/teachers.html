@@ -1,0 +1,14 @@
+<h1>Teachers</h1>
+
+<table border='1px solid' cellspacing="0"> 
+  <tr>
+    <td>Name</td>
+    <td>Subject</td>
+  </tr>
+      {% for i in teachers %}
+        <tr>
+            <td>{{i.name}}</td>
+            <td>{{i.subject}} </td> 
+        </tr>
+      {% endfor %}
+</table>
